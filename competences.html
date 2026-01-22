@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compétences</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/competences.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<div class="container">
+    <nav>
+        <div class="logo">
+            <img src="images/iit_logo.png" alt="iit_logo">
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Accueil</a>
+            <a href="parcour_academique.html">Parcours Académique</a>
+            <a href="competence.html" class="active">Compétences</a>
+            <a href="stage3.html">Stages</a>
+            <a href="passions.html">Passions</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+    <div class="main-content">
+        <div class="text-section full">
+            <h1 class="title">Mes Compétences</h1>
+
+            <section class="content-section">
+                <div class="skills-container">
+                    <div class="skill-category">
+                        <h3>Intelligence Artificielle</h3>
+                        <div class="badge-group">
+                            <span class="badge">Machine Learning</span>
+                            <span class="badge">Deep Learning</span>
+                            <span class="badge">Data Analysis</span>
+                            <span class="badge">Data Visualization</span>
+                            <span class="badge">NLP</span>
+                        </div>
+                    </div>
+
+                    <!-- PROGRAMMATION -->
+                    <div class="skill-category">
+                        <h3>Langages de Programmation</h3>
+                        <div class="skill-grid">
+                            <div class="skill-item">
+                                <div class="skill-name">Python</div>
+                                <div class="skill-bar"><div class="skill-progress" style="width:85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">Java / JEE</div>
+                                <div class="skill-bar"><div class="skill-progress" style="width:75%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">Matlab</div>
+                                <div class="skill-bar"><div class="skill-progress" style="width:70%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">C / Pascal</div>
+                                <div class="skill-bar"><div class="skill-progress" style="width:65%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">SQL</div>
+                                <div class="skill-bar"><div class="skill-progress" style="width:80%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- VHDL -->
+                    <div class="skill-category">
+                        <h3>Langages de Description Matérielle</h3>
+                        <div class="badge-group">
+                            <span class="badge">VHDL</span>
+                            <span class="badge">VHDL AMS</span>
+                        </div>
+                    </div>
+
+                    <!-- BD -->
+                    <div class="skill-category">
+                        <h3>Bases de Données</h3>
+                        <div class="skill-grid">
+                            <div class="skill-item">
+                                <div class="skill-name">MySQL</div>
+                                <div class="skill-bar"><div class="skill-progress" style="width:80%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">MongoDB</div>
+                                <div class="skill-bar"><div class="skill-progress" style="width:70%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- WEB -->
+                    <div class="skill-category">
+                        <h3>Développement Web</h3>
+                        <div class="skill-grid">
+                            <div class="skill-item">
+                                <div class="skill-name">HTML / CSS</div>
+                                <div class="skill-bar"><div class="skill-progress" style="width:90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">Angular</div>
+                                <div class="skill-bar"><div class="skill-progress" style="width:75%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- OUTILS -->
+                    <div class="skill-category">
+                        <h3>Outils de Programmation</h3>
+                        <div class="badge-group">
+                            <span class="badge">VS Code</span>
+                            <span class="badge">Eclipse</span>
+                            <span class="badge">CodeBlocks</span>
+                            <span class="badge">NetBeans</span>
+                            <span class="badge">Jupyter</span>
+                            <span class="badge">StarUML</span>
+                        </div>
+                    </div>
+
+                    <!-- SIMULATION -->
+                    <div class="skill-category">
+                        <h3>Simulation & Modélisation</h3>
+                        <div class="badge-group">
+                            <span class="badge">ModelSim</span>
+                            <span class="badge">LabVIEW</span>
+                        </div>
+                    </div>
+
+                    <!-- SYSTEMES -->
+                    <div class="skill-category">
+                        <h3>Systèmes</h3>
+                        <div class="badge-group">
+                            <span class="badge">Windows</span>
+                            <span class="badge">Linux</span>
+                        </div>
+                    </div>
+
+                    <!-- METHODES -->
+                    <div class="skill-category">
+                        <h3>Méthodes</h3>
+                        <div class="badge-group">
+                            <span class="badge">Scrum</span>
+                            <span class="badge">Pair Programming</span>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    const skills = document.querySelectorAll('.skill-item');
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting){
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.5 });
+    skills.forEach(skill => observer.observe(skill));
+
+    const categories = document.querySelectorAll('.skill-category');
+    const observerCat = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting){
+                entry.target.classList.add('visible');
+                observerCat.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.5 });
+    categories.forEach(cat => observerCat.observe(cat));
+});
+</script>
+
+</body>
+</html>

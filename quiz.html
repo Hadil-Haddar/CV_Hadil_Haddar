@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/quiz.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <nav>
+            <div class="logo">
+               
+                    <img src="images/iit_logo.png" alt="Logo iit">
+              
+            </div>
+
+            <div class="nav-links">
+                <a href="index.html">Accueil</a>
+                <a href="parcour_academique.html">Parcours Académique</a>
+                <a href="competences.html" >Compétences</a>
+                <a href="stage3.html">Stages</a>
+                <a href="passions.html" >Passions</a>
+                <a href="quiz.html" class="active">Quiz</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+
+        <main>
+        <section class="page-header">
+             <h1 class="title-quiz">Quiz Technologie</h1>
+           
+        </section>
+
+        <section class="content-section quiz-section">
+            <div class="quiz-container">
+                <form id="quizForm">
+                    <div class="quiz-question" id="question-1">
+                        <h3>1. Quel langage est principalement utilisé pour les applications web côté serveur?</h3>
+                        <div class="quiz-options">
+                            <label><input type="radio" name="q1" value="a"> HTML</label>
+                            <label><input type="radio" name="q1" value="b"> JavaScript</label>
+                            <label><input type="radio" name="q1" value="c"> Python</label>
+                            <label><input type="radio" name="q1" value="d"> CSS</label>
+                        </div>
+                    </div>
+
+                    <div class="quiz-question" id="question-2">
+                        <h3>2. Quelle est la fonction principale d'une base de données?</h3>
+                        <div class="quiz-options">
+                            <label><input type="radio" name="q2" value="a"> Stocker et récupérer des données</label>
+                            <label><input type="radio" name="q2" value="b"> Créer des interfaces graphiques</label>
+                            <label><input type="radio" name="q2" value="c"> Compiler du code</label>
+                            <label><input type="radio" name="q2" value="d"> Gérer la sécurité réseau</label>
+                        </div>
+                    </div>
+
+                    <div class="quiz-question" id="question-3">
+                        <h3>3. Quel framework JavaScript est utilisé pour construire des interfaces utilisateur?</h3>
+                        <div class="quiz-options">
+                            <label><input type="radio" name="q3" value="a"> Flask</label>
+                            <label><input type="radio" name="q3" value="b"> React</label>
+                            <label><input type="radio" name="q3" value="c"> Django</label>
+                            <label><input type="radio" name="q3" value="d"> Spring</label>
+                        </div>
+                    </div>
+
+                    <div class="quiz-question" id="question-4">
+                        <h3>4. Git est un outil de...</h3>
+                        <div class="quiz-options">
+                            <label><input type="radio" name="q4" value="a"> Contrôle de version</label>
+                            <label><input type="radio" name="q4" value="b"> Gestion de base de données</label>
+                            <label><input type="radio" name="q4" value="c"> Création d'interfaces</label>
+                            <label><input type="radio" name="q4" value="d"> Compilation de code</label>
+                        </div>
+                    </div>
+
+                    <div class="quiz-question" id="question-5">
+                        <h3>5. Quel est le rôle du CSS?</h3>
+                        <div class="quiz-options">
+                            <label><input type="radio" name="q5" value="a"> Structurer le contenu HTML</label>
+                            <label><input type="radio" name="q5" value="b"> Ajouter des styles visuels</label>
+                            <label><input type="radio" name="q5" value="c"> Créer la logique du serveur</label>
+                            <label><input type="radio" name="q5" value="d"> Gérer les bases de données</label>
+                        </div>
+                    </div>
+
+                    <div class="quiz-question" id="question-6">
+                        <h3>6. SQL est utilisé pour...</h3>
+                        <div class="quiz-options">
+                            <label><input type="radio" name="q6" value="a"> Créer des animations</label>
+                            <label><input type="radio" name="q6" value="b"> Interroger et manipuler les données</label>
+                            <label><input type="radio" name="q6" value="c"> Structurer des pages web</label>
+                            <label><input type="radio" name="q6" value="d"> Gérer les utilisateurs</label>
+                        </div>
+                    </div>
+
+                    <div class="quiz-question" id="question-7">
+                        <h3>7. Quel est le type de données d'une variable en JavaScript?</h3>
+                        <div class="quiz-options">
+                            <label><input type="radio" name="q7" value="a"> Strictement typé</label>
+                            <label><input type="radio" name="q7" value="b"> Faiblement typé</label>
+                            <label><input type="radio" name="q7" value="c"> Non typé</label>
+                            <label><input type="radio" name="q7" value="d"> Très typé</label>
+                        </div>
+                    </div>
+
+                    <div class="quiz-question" id="question-8">
+                        <h3>8. RESTful API utilise principalement quels verbes HTTP?</h3>
+                        <div class="quiz-options">
+                            <label><input type="radio" name="q8" value="a"> GET, POST, PUT, DELETE</label>
+                            <label><input type="radio" name="q8" value="b"> START, STOP, PAUSE</label>
+                            <label><input type="radio" name="q8" value="c"> SEND, RECEIVE, STORE</label>
+                            <label><input type="radio" name="q8" value="d"> CREATE, EDIT, REMOVE</label>
+                        </div>
+                    </div>
+
+                    <div class="quiz-question" id="question-9">
+                        <h3>9. L'héritage en POO permet de...</h3>
+                        <div class="quiz-options">
+                            <label><input type="radio" name="q9" value="a"> Réutiliser le code de classes parentes</label>
+                            <label><input type="radio" name="q9" value="b"> Créer plusieurs instances d'une classe</label>
+                            <label><input type="radio" name="q9" value="c"> Limiter l'accès aux propriétés</label>
+                            <label><input type="radio" name="q9" value="d"> Améliorer les performances</label>
+                        </div>
+                    </div>
+
+                    <div class="quiz-question" id="question-10">
+                        <h3>10. Quel est le principal avantage du responsive design?</h3>
+                        <div class="quiz-options">
+                            <label><input type="radio" name="q10" value="a"> Réduire la taille des fichiers</label>
+                            <label><input type="radio" name="q10" value="b"> S'adapter à différentes tailles d'écran</label>
+                            <label><input type="radio" name="q10" value="c"> Augmenter la sécurité</label>
+                            <label><input type="radio" name="q10" value="d"> Simplifier le code</label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Valider le Quiz</button>
+                </form>
+
+                <div id="resultsContainer" class="results-container" style="display: none;">
+                    <h2>Résultats de Votre Quiz</h2>
+                    <div class="score-display">
+                        <div class="score-circle">
+                            <span class="score-text" id="scoreText">0/10</span>
+                        </div>
+                        <p class="score-percentage" id="scorePercentage">0%</p>
+                    </div>
+                    <div class="answers-review" id="answersReview"></div>
+                    <button class="btn btn-secondary" onclick="location.reload()">Recommencer le Quiz</button>
+                </div>
+            </div>
+        </section>
+    </main>
+<script src="js/quiz.js" defer></script>
+
+</body>
+</html>

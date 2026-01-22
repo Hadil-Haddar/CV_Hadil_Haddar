@@ -1,0 +1,88 @@
+.passions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.passion-card {
+    background-color: var(--neutral-light);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.passion-card:hover {
+    transform: translateY(-8px);
+}
+
+.passion-icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.passion-card h3 {
+    margin-bottom: 15px;
+    color: var(--text-primary);
+}
+
+.passion-card p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+.qualities-section h2 {
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+}
+
+.qualities-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.quality-item {
+    background-color: var(--neutral-light);
+    padding: 20px;
+    border-radius: var(--border-radius);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.quality-icon {
+    color: var(--success-color);
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.quality-item p {
+    color: var(--text-primary);
+    font-weight: 500;
+}
+.title { 
+    text-align: center;
+    color: #1fa4dd;
+    font-size: 36px;
+    margin-bottom: 30px;
+    position: relative;
+    transition: 0.3s;
+}
+
+.title:hover {
+    text-shadow: 0 0 10px rgba(31,164,221,0.7);
+}
+.main-content {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+    padding: 50px 20px; 
+    box-sizing: border-box;
+}
+.text-section.full {
+    width: 100%;      
+    max-width: 1200px; 
+    margin: 0 auto;   
+}
